@@ -23,7 +23,7 @@ license: MIT
 ## 按需补查
 
 - 需要在领星操作页面、核对快捷日期或定位广告系统入口时，读[浏览器操作](references/browser-navigation.md)。
-- 指定亚马逊「结算利润」页面或月度汇总时，读[结算利润取数与核对](references/settlement-profit.md)，先确认报表来源再选工具。
+- 指定亚马逊「结算利润」页面或月度汇总时，读[结算利润取数与核对](references/settlement-profit.md)，用已登录浏览器读指定报表、核对月份与利润行，再按需用 MCP 查可比来源。
 - 需要追查销量下滑或判断跟卖是否影响购物车时，读[销量与 Buy Box 核查](references/sales-buy-box.md)。普通销量查询按上面的取数流程即可。
 
 ## 判断数据能否使用
